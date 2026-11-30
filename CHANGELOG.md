@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.3.1](https://github.com/Apollogeddon/ignition-tofu/compare/v1.3.0...v1.3.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** Bump the dependencies group across 2 directories with 2 updates ([#131](https://github.com/Apollogeddon/ignition-tofu/issues/131)) ([a4d10f8](https://github.com/Apollogeddon/ignition-tofu/commit/a4d10f8667c5559295fc360a35acc45d9a30f5d8))
+* **provider:** Take the gateway's own driver names, so a sql server connection can be created ([07c3e7c](https://github.com/Apollogeddon/ignition-tofu/commit/07c3e7c94304ef85430f89bce9619ed9a8f64c68))
+* **provider:** Take the gateway's own driver names, so a sql server connection can be created ([ad2c3c2](https://github.com/Apollogeddon/ignition-tofu/commit/ad2c3c239bf4300d65e14cffc2eb15f5c9b902f9))
+
 ## [1.3.0](https://github.com/Apollogeddon/ignition-tofu/compare/v1.2.5...v1.3.0) (2026-11-27)
 
 
