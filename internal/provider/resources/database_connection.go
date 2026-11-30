@@ -73,20 +73,16 @@ func (r *DatabaseConnectionResource) Schema(ctx context.Context, req resource.Sc
 				Default:     booldefault.StaticBool(true),
 			},
 			"type": schema.StringAttribute{
-				Description: "The type of the database connection (e.g., MariaDB, PostgreSQL). Maps to 'driver' in Ignition.",
+				Description: "The JDBC driver the connection uses, by its name on the gateway: one of the drivers an 8.3 gateway ships (MariaDB, Microsoft SQLServer, MySQL, Oracle Database, PostgreSQL, SQLite), or one uploaded to it. Maps to 'driver' in Ignition, which refuses a name it doesn't have.",
 				Required:    true,
 				Validators: []validator.String{
-					stringvalidator.OneOf(
-						"MariaDB",
-						"PostgreSQL",
-						"MySQL",
-						"SQLServer",
-						"Oracle",
-					),
+					// any driver name: the gateway's built-in ones differ from their display names (Microsoft
+					// SQLServer, Oracle Database), and a gateway can have drivers uploaded to it
+					stringvalidator.LengthAtLeast(1),
 				},
 			},
 			"translator": schema.StringAttribute{
-				Description: "The SQL translator used to negotiate variances in syntax (e.g., MYSQL, POSTGRESQL).",
+				Description: "The SQL translator used to negotiate variances in syntax: MYSQL (MariaDB and MySQL), MSSQL, ORACLE, POSTGRES or SQLITE.",
 				Required:    true,
 			},
 			"connect_url": schema.StringAttribute{
