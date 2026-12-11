@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.2](https://github.com/Apollogeddon/ignition-tofu/compare/v1.3.1...v1.3.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** Bump lefthook ([#139](https://github.com/Apollogeddon/ignition-tofu/issues/139)) ([fbba5ca](https://github.com/Apollogeddon/ignition-tofu/commit/fbba5ca92b6fe07e800320436adf185bd6dd46fb))
+* **deps:** Bump lefthook ([#142](https://github.com/Apollogeddon/ignition-tofu/issues/142)) ([43c2a5a](https://github.com/Apollogeddon/ignition-tofu/commit/43c2a5a4fd010f02f9af96c265f89081134a7701))
+
 ## [1.3.1](https://github.com/Apollogeddon/ignition-tofu/compare/v1.3.0...v1.3.1) (2026-11-30)
 
 
